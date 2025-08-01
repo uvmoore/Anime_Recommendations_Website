@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+
+<style>
+ body{
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: burlywood;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    label{
+        display: block;
+        margin-bottom: 8px;
+        color: white;
+        font-size: 50px;
+        text-align: center;
+    }
+
+    input, select{
+        width: 100%;
+        padding: 10px;
+        margin: 10px;
+        box-sizing: border-box;
+        border: 1px solid black;
+        border-radius: 4px;
+        font-size: 20px;
+    }
+
+    input[type="checkbox"] {
+         width: 30px;
+         height: 30px;
+    }
+
+</style>
+
+<body>
+
+<div class = "GenreSelection">
+    <form action = "/GenreSelect" id="ProfileForm" method = "POST">
+    <input type = "checkbox" id="Genre1" name="Genre1" value = "Action">
+    <label for = "Genre1"> Action</label><br>
+    <input type = "checkbox" id="Genre2" name="Genre2" value = "Romance">
+    <label for = "Genre2">Romance</label><br>
+    <input type = "checkbox" id="Genre3" name="Genre3" value = "Comedy">
+    <label for = "Genre3">Comedy</label><br>
+    <input type = "checkbox" id="Genre4" name="Genre4" value = "Thriller">
+    <label for = "Genre4">Thriller</label><br>
+    <input type = "checkbox" id="Genre5" name="Genre5" value = "Adventure">
+    <label for = "Genre5">Adventure</label><br>
+    <input type = "checkbox" id="Genre6" name="Genre6" value = "Horror">
+    <label for = "Genre6">Horror</label><br>
+
+</div>
+
+</body>
+</html>

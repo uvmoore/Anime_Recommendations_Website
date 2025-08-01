@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+  <link rel="stylesheet" href="Anime Rec Homepage CSS.css">
+
+    <style>
+
+        body{
+            background-color: burlywood;
+        }
+
+        .HomePage{
+            border-radius: 25px;
+            border: 2px solid #73AD21;
+            padding: 20px;
+            display: grid;
+            color: white;
+
+        }
+
+        .line{
+            height: 1px;
+            width: 100%;
+            border: none;
+            background-color: white;
+        }
+
+        #MangaRecommendationsSystem{
+            float: left;
+            text-align: center;
+            background-color: 	#A45A52;
+            margin-right: 20px;
+            width: 8vw;
+            height: 100vh;
+        }
+
+        #UploadPreviousMangas{
+
+            grid-column: 2/3;
+            grid-row: 1/3;
+            height: 25vh;
+            width: 85vw;
+            margin-left: 10px;
+            margin-bottom: 15px;
+            background-color: 	#A45A52;
+
+        }
+
+        #GeneratedRecommendations{
+            background-color: 	#A45A52;
+            height: 200px;
+            width: 85vw;
+            grid-column: 3/3;
+            grid-row: 2/3;
+            margin-left: 10px;
+            margin-bottom: 15px;
+        }
+
+        #UploadButton{
+            display: block;
+            margin: auto;
+        }
+
+        #MangaRecommendationsSystemTitle{
+            font-weight: bold;
+            font-size: 150%;
+            text-align: center;
+
+        }
+
+
+    </style>
+
+
+</head>
+<body>
+
+<img id="profile" src="" alt="" width="200" height="200" style = "display:none;" onload="displayProfilePic()" class="profile">
+
+<script src="Anime Rec Homepage JS.js"></script>
+<script src="Load Profile Pic.js" defer></script>
+
+<div id="MangaRecommendationsSystem" class="HomePage">
+    <p id="MangaRecommendationsSystemTitle">Manga Recommendation System</p>
+    <hr class = "line">
+
+
+</div>
+
+
+
+<div id="UploadPreviousMangas" class="HomePage">
+
+    <!-- <img src="upload button.png" alt="upload button" width="200" height="200" id="UploadButton"> -->
+     <div style="position: relative; display: inline-block;">
+         <img src="static/upload button.png" alt="upload button" width="200" height="200" id="UploadButton">
+         <form method ="POST" action="/HomePage" enctype="multipart/form-data">
+         <input type="file" name="file" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer;" onchange="this.form.submit();">
+         </form>
+     </div>
+
+ </div>
+
+{% for i in initial_file_recommendations %}
+ <div id="GeneratedRecommendations" class="HomePage">
+     {{i}}
+ </div>
+{% endfor %}
+
+
+
+
+
+
+
+ </body>
+ </html>
